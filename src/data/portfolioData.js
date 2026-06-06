@@ -1,7 +1,7 @@
 export const portfolioData = {
   hero: {
     name: "MUSTAFA SHAIKH",
-    title: "Business Development Manager | Sales & Revenue Growth Specialist",
+    title: "Manager-Business Development  | Sales & Revenue Growth Specialist",
     tagline: "Driving Revenue Growth Through Strategic Sales Leadership",
     subtext:
       "Results-driven Business Development & Sales Leader with 8+ years of experience across EdTech, Logistics, and Retail — specializing in B2B enterprise sales, key account management, and regional growth. Managed a ₹18 Cr+ business portfolio with full P&L ownership, generated ₹1 Cr+ in revenue, ranked #2 out of 600+ BDEs nationally, and consistently delivered exceptional growth through consultative selling, account expansion, and high-performance team leadership."
